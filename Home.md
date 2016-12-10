@@ -3,7 +3,6 @@ Zmienne komunikacji POST/JSON:
 * **\_\_form\_\_** - waliduje przesłany formularz i zwraca informacje zwrotną podsyłając adres przekierowań.
 * **\_\_exist\_\_** - zwraca w JSON odpowiedź, czy istnieje w bazie danych wartość dla danego pola.
 * **\_\_url\_\_** - zawiera adres url przekierowania (zazwyczaj na stronę komunikatów).
-* **\_\_error\_\_** - zawiera komunikat o błędzie.
 * **\_\_message\_\_** - zawiera komunikat.
 
 Dla wielokrokowych formularzy:
