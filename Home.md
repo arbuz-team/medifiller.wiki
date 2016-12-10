@@ -7,4 +7,4 @@ Zmienne komunikacji POST/JSON:
 * **\__message__** - zawiera komunikat.
 
 Dla wielokrokowych formularzy:
-* **\__step_<name>__** - informuje, który krok został wykonany. W miejsce <name> wpisywana jest wybrana nazwa dla aktualnego kroku.
+* **\__step_"name"__** - informuje, który krok został wykonany. W miejsce "name" wpisywana jest wybrana nazwa dla aktualnego kroku.
