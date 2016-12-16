@@ -6,5 +6,4 @@ Zmienne komunikacji POST/JSON:
 * **\_\_delete\_\_** - usuwa rekord z bazy danych o wskazanym ID w tym polu.
 * **\_\_url\_\_** - zawiera adres url przekierowania (zazwyczaj na stronę komunikatów).
 
-Dla wielokrokowych formularzy:
-* **\_\_step_name\_\_** - informuje, który krok został wykonany. W miejsce "name" wpisywana jest wybrana nazwa dla aktualnego kroku.
+Dla wielokrokowych formularzy przesyłane są wzajemnie nazwy formularzy. System zależy od zapotrzebowania. 
